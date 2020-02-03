@@ -2,7 +2,7 @@
 
 ## Core
 
-- [React](https://github.com/facebook/react)
+- [React](https://github.com/facebook/react) ([License](https://github.com/facebook/react/blob/master/LICENSE))
 - [React Native](https://github.com/facebook/react-native) ([Docs](https://facebook.github.io/react-native/docs/activityindicator))
 - [React Navigation](https://github.com/react-navigation/react-navigation) ([Docs](https://reactnavigation.org/docs))
 
