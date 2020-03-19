@@ -1,5 +1,3 @@
-# Libraries We Use
-
 ## Core
 
 - [React](https://github.com/facebook/react) ([License](https://github.com/facebook/react/blob/master/LICENSE))
