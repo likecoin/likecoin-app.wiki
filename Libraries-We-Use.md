@@ -22,6 +22,7 @@
 ## UI
 - [LinearGradient](https://github.com/react-native-community/react-native-linear-gradient)
 - [Shadow Generator](https://ethercreative.github.io/react-native-shadow-generator/)
+- [react-native-swipe-list-view](https://github.com/jemise111/react-native-swipe-list-view)
 - [Kitten UI](https://akveo.github.io/react-native-ui-kitten/docs)
 - [SVG Transformer](https://github.com/kristerkari/react-native-svg-transformer)
 
